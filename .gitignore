@@ -1,0 +1,24 @@
+# 构建目录
+build/
+
+# CMake 临时文件
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# VSCode 配置
+.vscode/
+
+# 编译生成文件
+*.o
+*.obj
+*.so
+*.exe
+*.a
+*.out
+
+# 临时或系统文件
+.DS_Store
+*.swp
