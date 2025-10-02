@@ -7,7 +7,7 @@
 void estimate_initial_velocity(const std::vector<BulletPos>& positions, double& vx0, double& vy0);
 
 int main() {
-    std::string video_path = "/home/niki/RM/RMV-Task3-ceres/video/video.mp4";
+    std::string video_path = "/home/niki/RM/RMV-Task3-ceres/video_raw/video.mp4";
     
 
     /*获取所有帧的弹丸位置*/
